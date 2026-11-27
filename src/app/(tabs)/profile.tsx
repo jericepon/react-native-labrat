@@ -6,7 +6,7 @@ export default function Index() {
       <Button color={"#0485f7"} title="Text" onPress={() => alert("Test")} />
       {Array.from({ length: 20 }, (item) => ({ id: `post-${Math.random()}` })).map((i) => (
         <View style={style.block} key={i.id}>
-          <Text>{ i.id }</Text>
+          <Text>{i.id}</Text>
         </View>
       ))}
     </ScrollView>

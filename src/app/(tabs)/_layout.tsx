@@ -15,15 +15,5 @@ export default function _TabsLayout() {
       <Tabs.Screen name="profile" options={{ title: "Profile", tabBarIcon: ({ color }) => <AppIcon color={color} name="profile" /> }} />
       <Tabs.Screen name="posts" options={{ title: "Posts", tabBarIcon: ({ color }) => <AppIcon color={color} name="posts" /> }} />
     </Tabs>
-    // <NativeTabs>
-    //   <NativeTabs.Trigger name="index">
-    //       <NativeTabs.Trigger.Label>Home</NativeTabs.Trigger.Label>
-    //       <NativeTabs.Trigger.Icon sf="homepod.fill" md="home" />
-    //   </NativeTabs.Trigger>
-    //   <NativeTabs.Trigger name="about">
-    //       <NativeTabs.Trigger.Label>About</NativeTabs.Trigger.Label>
-    //       <NativeTabs.Trigger.Icon sf="info.bubble" md="info" />
-    //   </NativeTabs.Trigger>
-    // </NativeTabs>
   )
 }
